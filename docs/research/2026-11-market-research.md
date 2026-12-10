@@ -1,5 +1,9 @@
 # MailMouse market research — November 2026
 
+> Follow-up (2026-12-10): competitor SEO analysis, GDPR/archive check,
+> go/no-go view and adjacent ideas are in
+> [2026-12-competitor-analysis.md](2026-12-competitor-analysis.md).
+
 Research date: 2026-11-26. Prices come from vendor pages and review sites as
 indexed on that date. Some sources disagree; verify before quoting publicly.
 

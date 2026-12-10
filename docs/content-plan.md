@@ -56,6 +56,22 @@ organiser moves on."
 6. `/pricing/` — publish once flat pricing is validated with waitlist users.
 7. `/alumni-email-list/`, `/client-project-email-lists/` for agencies.
 
+### Added 2026-12-10 (from [research/2026-12-competitor-analysis.md](research/2026-12-competitor-analysis.md))
+
+- **Spam checker tool** — free SPF/DKIM/DMARC checker targeting "why are my
+  emails going to spam" (700/mo, KD 10, no rival ranks). Highest priority:
+  a tool still gets clicks when Google shows an AI answer.
+- **Strengthen `/how-to-create-a-group-email-in-gmail/`** — Gaggle's matching
+  page brings ~46% of its traffic and has only 2 sites linking to it.
+- **`/shared-email-address/`** — role addresses for clubs and tiny businesses
+  (90/mo, KD 1, untargeted).
+- **Strengthen `/hoa-residents-associations/`** — Gaggle sits at #8–9 with a
+  thin page.
+- **`/google-groups-spam/`** (50/mo, KD 0) and **`/neighborhood-email-list/`**
+  (40/mo) — small, uncontested.
+- Comparison pages (item 4): lead with flat pricing and EU hosting. Do **not**
+  claim GDPR or archives as advantages — both rivals have them.
+
 ## Rules for all new copy
 
 - Pre-launch: describe features as "MailMouse will…" or "built to…". Never
